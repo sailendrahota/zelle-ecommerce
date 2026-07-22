@@ -12,12 +12,16 @@ import org.springframework.web.client.RestClient;
 import org.springframework.web.util.UriComponentsBuilder;
 
 @Service
-@RequiredArgsConstructor
+//@RequiredArgsConstructor
 public class CustomerService extends AbstractCircuitBreakFallbackHandler {
 
     private final RestClient restClient;
     private final ServiceUrlConfig serviceUrlConfig;
-
+    // Remove @RequiredArgsConstructor and add this custom constructor
+    public CustomerService(RestClient.Builder restClientBuilder, ServiceUrlConfig serviceUrlConfig) {
+        this.restClient = restClientBuilder.build();
+        this.serviceUrlConfig = serviceUrlConfig;
+    }
 //    @Retry(name = "restApi")
     @CircuitBreaker()
     public CustomerVm getCustomer() {

@@ -69,7 +69,7 @@ elapsed_fmt() {
 # Config
 CLUSTER_NAME="ecommerce"
 NAMESPACE="ecommerce"
-REGISTRY="ghcr.io/hoangtien2k3"
+REGISTRY="ghcr.io/sailendrahota"
 HOSTS_ENTRY="127.0.0.1 ecommerce.local admin.ecommerce.local api.ecommerce.local keycloak.ecommerce.local rustfs.ecommerce.local"
 
 SERVICES=(

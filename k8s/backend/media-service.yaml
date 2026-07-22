@@ -42,7 +42,7 @@ spec:
           type: RuntimeDefault
       containers:
         - name: media-service
-          image: ghcr.io/hoangtien2k3/media-service:latest
+          image: ghcr.io/sailendrahota/media-service:latest
           imagePullPolicy: Always
           terminationMessagePolicy: FallbackToLogsOnError
           securityContext:

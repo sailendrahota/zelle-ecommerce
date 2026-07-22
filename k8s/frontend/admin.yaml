@@ -25,7 +25,7 @@ spec:
           type: RuntimeDefault
       containers:
         - name: admin
-          image: ghcr.io/hoangtien2k3/frontend-admin:latest
+          image: ghcr.io/sailendrahota/frontend-admin:latest
           imagePullPolicy: Always
           terminationMessagePolicy: FallbackToLogsOnError
           securityContext:

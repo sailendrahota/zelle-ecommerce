@@ -34,7 +34,7 @@ spec:
           type: RuntimeDefault
       containers:
         - name: rating-service
-          image: ghcr.io/hoangtien2k3/rating-service:latest
+          image: ghcr.io/sailendrahota/rating-service:latest
           imagePullPolicy: Always
           terminationMessagePolicy: FallbackToLogsOnError
           securityContext:

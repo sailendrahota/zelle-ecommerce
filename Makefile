@@ -1,4 +1,4 @@
-REGISTRY  ?= ghcr.io/hoangtien2k3/ecommerce-microservices
+REGISTRY  ?= ghcr.io/sailendrahota/ecommerce-microservices
 TAG       ?= latest
 NAMESPACE ?= ecommerce
 SHA       := $(shell git rev-parse --short HEAD 2>/dev/null || echo "local")
@@ -175,7 +175,7 @@ k8s-nuke:
 
 ## Login to GHCR (requires GITHUB_TOKEN env var or gh auth token)
 ghcr-login:
-	echo "$(GITHUB_TOKEN)" | docker login ghcr.io -u hoangtien2k3 --password-stdin
+	echo "$(GITHUB_TOKEN)" | docker login ghcr.io -u sailendrahota --password-stdin
 
 ## Push images with git SHA tag (used by CI/CD)
 k8s-push-sha:
@@ -250,7 +250,7 @@ arc-runner:
 	@[ -n "$(GITHUB_PAT)" ] || (echo "Usage: make arc-runner GITHUB_PAT=ghp_xxx" && exit 1)
 	helm install arc-runner-set \
 		--namespace arc-runners --create-namespace \
-		--set githubConfigUrl="https://github.com/hoangtien2k3/ecommerce-microservices" \
+		--set githubConfigUrl="https://github.com/sailendrahota/ecommerce-microservices" \
 		--set githubConfigSecret.github_token="$(GITHUB_PAT)" \
 		oci://ghcr.io/actions/actions-runner-controller-charts/gha-runner-scale-set
 	@echo "Runner deployed! Check: kubectl get pods -n arc-runners"

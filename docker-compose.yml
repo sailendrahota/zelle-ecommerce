@@ -158,7 +158,7 @@ services:
       - ecommerce-network
 
   auth-service:
-    image: ghcr.io/hoangtien2k3/auth-service:latest
+    image: ghcr.io/sailendrahota/auth-service:latest
     pull_policy: always
     container_name: auth-service
     ports:
@@ -182,7 +182,7 @@ services:
       - ecommerce-network
 
   product-service:
-    image: ghcr.io/hoangtien2k3/product-service:latest
+    image: ghcr.io/sailendrahota/product-service:latest
     pull_policy: always
     container_name: product-service
     ports:
@@ -199,7 +199,7 @@ services:
       - ecommerce-network
 
   order-service:
-    image: ghcr.io/hoangtien2k3/order-service:latest
+    image: ghcr.io/sailendrahota/order-service:latest
     pull_policy: always
     container_name: order-service
     ports:
@@ -219,7 +219,7 @@ services:
       - ecommerce-network
 
   payment-service:
-    image: ghcr.io/hoangtien2k3/payment-service:latest
+    image: ghcr.io/sailendrahota/payment-service:latest
     pull_policy: always
     container_name: payment-service
     ports:
@@ -239,7 +239,7 @@ services:
       - ecommerce-network
 
   shipping-service:
-    image: ghcr.io/hoangtien2k3/shipping-service:latest
+    image: ghcr.io/sailendrahota/shipping-service:latest
     pull_policy: always
     container_name: shipping-service
     ports:
@@ -256,7 +256,7 @@ services:
       - ecommerce-network
 
   inventory-service:
-    image: ghcr.io/hoangtien2k3/inventory-service:latest
+    image: ghcr.io/sailendrahota/inventory-service:latest
     pull_policy: always
     container_name: inventory-service
     ports:
@@ -273,7 +273,7 @@ services:
       - ecommerce-network
 
   favourite-service:
-    image: ghcr.io/hoangtien2k3/favourite-service:latest
+    image: ghcr.io/sailendrahota/favourite-service:latest
     pull_policy: always
     container_name: favourite-service
     ports:
@@ -290,7 +290,7 @@ services:
       - ecommerce-network
 
   rating-service:
-    image: ghcr.io/hoangtien2k3/rating-service:latest
+    image: ghcr.io/sailendrahota/rating-service:latest
     pull_policy: always
     container_name: rating-service
     ports:
@@ -307,7 +307,7 @@ services:
       - ecommerce-network
 
   media-service:
-    image: ghcr.io/hoangtien2k3/media-service:latest
+    image: ghcr.io/sailendrahota/media-service:latest
     pull_policy: always
     container_name: media-service
     ports:
@@ -330,7 +330,7 @@ services:
       - ecommerce-network
 
   tax-service:
-    image: ghcr.io/hoangtien2k3/tax-service:latest
+    image: ghcr.io/sailendrahota/tax-service:latest
     pull_policy: always
     container_name: tax-service
     ports:
@@ -347,7 +347,7 @@ services:
       - ecommerce-network
 
   promotion-service:
-    image: ghcr.io/hoangtien2k3/promotion-service:latest
+    image: ghcr.io/sailendrahota/promotion-service:latest
     pull_policy: always
     container_name: promotion-service
     ports:
@@ -364,7 +364,7 @@ services:
       - ecommerce-network
 
   search-service:
-    image: ghcr.io/hoangtien2k3/search-service:latest
+    image: ghcr.io/sailendrahota/search-service:latest
     pull_policy: always
     container_name: search-service
     ports:
@@ -384,7 +384,7 @@ services:
       - ecommerce-network
 
   notification-service:
-    image: ghcr.io/hoangtien2k3/notification-service:latest
+    image: ghcr.io/sailendrahota/notification-service:latest
     pull_policy: always
     container_name: notification-service
     ports:
@@ -411,7 +411,7 @@ services:
   # FRONTEND — Next.js
   # ============================================================
   frontend:
-    image: ghcr.io/hoangtien2k3/frontend:latest
+    image: ghcr.io/sailendrahota/frontend:latest
     pull_policy: always
     container_name: frontend
     ports:
