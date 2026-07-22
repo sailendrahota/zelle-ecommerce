@@ -11,7 +11,7 @@
     <img src="https://sonarcloud.io/api/project_badges/measure?project=hoangtien2k3_ecommerce-microservices&metric=alert_status" alt="Quality Gate">
   </a>
   <a href="https://sonarcloud.io/project/configuration?id=hoangtien2k3_ecommerce-microservices">
-    <img src="https://sonarcloud.io/api/project_badges/measure?project=hoangtien2k3_ecommerce-microservices&metric=sqale_index" alt="Maintainability">
+    <img src="https://sonarcloud.io[ingress](k8s/ingress)/api/project_badges/measure?project=hoangtien2k3_ecommerce-microservices&metric=sqale_index" alt="Maintainability">
   </a>
   <a href="LICENSE">
     <img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License">
