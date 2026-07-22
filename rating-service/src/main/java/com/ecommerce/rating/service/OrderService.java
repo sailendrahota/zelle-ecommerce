@@ -12,12 +12,15 @@ import org.springframework.web.client.RestClient;
 import org.springframework.web.util.UriComponentsBuilder;
 
 @Service
-@RequiredArgsConstructor
+//@RequiredArgsConstructor
 public class OrderService extends AbstractCircuitBreakFallbackHandler {
 
     private final RestClient restClient;
     private final ServiceUrlConfig serviceUrlConfig;
-
+    public OrderService(RestClient.Builder restClientBuilder, ServiceUrlConfig serviceUrlConfig) {
+        this.restClient = restClientBuilder.build();
+        this.serviceUrlConfig = serviceUrlConfig;
+    }
 //    @Retry(name = "restApi")
     @CircuitBreaker()
     public OrderExistsByProductAndUserGetVm checkOrderExistsByProductAndUserWithStatus(final Long productId) {
